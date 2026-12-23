@@ -70,7 +70,7 @@
 </h3>
 
 <p align="center">
-  Showcasing 17+ years of enterprise architecture experience through an interactive, AI-enhanced digital presence.<br />
+  Showcasing 18+ years of enterprise architecture experience through an interactive, AI-enhanced digital presence.<br />
   Built with vanilla JS, no frameworks — just clean code.
 </p>
 
